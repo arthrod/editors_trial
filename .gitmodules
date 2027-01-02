@@ -1,0 +1,3 @@
+[submodule "harness/docsplus/repo-copy"]
+	path = harness/docsplus/repo-copy
+	url = https://github.com/arthrod/editors_trial.git
